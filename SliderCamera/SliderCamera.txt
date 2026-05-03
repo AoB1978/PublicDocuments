@@ -1,0 +1,71 @@
+Mecánica:
+
+Perfil 2040:
+https://www.makergal.es/product-page/perfil-g-slot-2040-anodizado-negro
+
+Kit carro 2040:
+https://www.makergal.es/product-page/kit-carro-2040
+
+4 Tornillos M5x8 para soporte de motor y polea
+4 Tornillos M4x8 para soporte de pared con 4 tuercas de M4
+1 Tornillo  M4x16 para sensor de proximidady tuerca de M4
+4 tornillos M3x8 para motor con 4 arandelas.
+
+Polea dentada GT2:
+https://es.aliexpress.com/item/32921042288.html?spm=a2g0o.order_list.order_list_main.14.5668194dIAw68j&gatewayAdapt=glo2esp
+
+Engranaje polea: 
+https://es.aliexpress.com/item/32880094715.html?spm=a2g0o.order_list.order_list_main.31.75ca194dyjFvwm&gatewayAdapt=glo2esp
+
+Motor pas a paso NEMA 17
+https://www.amazon.es/STEPPERONLINE-42x42x39mm-conector-impresora-fresadora/dp/B0B38GX54H/ref=sr_1_6_pp?dib=eyJ2IjoiMSJ9.qahJaYsgSDkqiHhbdcaDuYiayiYpd8ZJcYu99Ljf8cqJFJOy-WrS0Qsyhs2U7h5dceAycHIATX1a7D3KRJqmkDRxUF5AgdkXUNDjsYnEWailoId_qnMrokNOxaLJ-0xWbW7hJ5V2gK7vziBCSc8EzNqEIF4jXGvhqxiuwOMISShOKjsDu4LdRslM9YF85mGI2rH5TYG36vQetWYZLtIk1bmZ0JpBYBfQyEf-3v-olYv_BDrHeWRjDeey1UYIzJjWydhGeZba5gv1a4A9oLfrTSBWzpYtK8JSPDQ2GflHrZY.Yd5dXWQEgEh1ef-07sA18ZmyLr2TMQPbqU5P39PSWrg&dib_tag=se&keywords=motor+paso+a+paso&qid=1777685576&sr=8-6
+
+
+---------------------------------------------------------------
+Electrónica:
+Proyecto:
+https://oshwlab.com/team-aob/slidercamera
+
+Componentes:
+Pantalla TFT con Encoder:
+https://es.aliexpress.com/item/1005008766561044.html?spm=a2g0o.order_list.order_list_main.25.5668194dIAw68j&gatewayAdapt=glo2esp
+
+A4988:
+https://es.aliexpress.com/item/1005009976464649.html?spm=a2g0o.productlist.main.2.6fe1d331d331nP&algo_pvid=238fe1bb-eb0f-48aa-8ebb-0e03a84c6ab2&algo_exp_id=238fe1bb-eb0f-48aa-8ebb-0e03a84c6ab2-1&pdp_ext_f=%7B%22order%22%3A%22308%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21EUR%212.55%211.76%21%21%2119.99%2113.79%21%40211b61ae17777692809616726e8eec%2112000050741314949%21sea%21ES%21197759036%21X%211%210%21n_tag%3A-29919%3Bd%3A8d05e9c%3Bm03_new_user%3A-29895&curPageLogUid=0XJ0rm0cSbBn&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005009976464649%7C_p_origin_prod%3A
+
+Sensor de proximidad:
+https://www.aliexpress.com/ssr/300000512/BundleDeals2?spm=a2g0o.productlist.main.1.6c085709xrhy3P&productIds=1005008001770390:12000046419080721&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005008001770390%7C_p_origin_prod%3A&pvid=989f415a-4cf9-4e02-9a2d-4f19eaf97acb
+
+
+Arduino nano:
+https://www.amazon.es/Desarrollo-microcontrolador-AYWHP-Microcontrolador-Compatible/dp/B0DFGX3MSL/ref=sr_1_20?adgrpid=55962430077&dib=eyJ2IjoiMSJ9.ByKaTCypSd8lx8HwTf-57lnhHm3T9xIJBw2Eg9GOuulQVP95L8ypMCNi2bwfvKLZIlTbp8NSEq-TG9XmCKZmSOX04MLMTkxHdwkIkV3glB9XrH_1U8XsnLc7yKVpsji4J4y9PQkeyv5VQHgADv_E7EY7c3xQuDquxdbuRn_gS0g7aUwaVLzoNTrctbty85YYoTWG9VNWTrAqqmwScdedecdYGYDT2ntGQRnRIcP0vb46O2yIAq187REUiOH1XhwoP5ZwoiP8SzL2ih6lPjPlH4ACYeRT47fj0nICogH7cJE.qLwgklxOlwMGjniZ90WKb5TETrbZdbKu7PAwnBRO_CA&dib_tag=se&hvadid=275301519501&hvdev=c&hvexpln=0&hvlocphy=9227301&hvnetw=g&hvocijid=18360550526325610487--&hvqmt=e&hvrand=18360550526325610487&hvtargid=kwd-296545676784&keywords=arduino+nano&mcid=fc1017b900923c31add0e9d3b31daca6&qid=1777769367&sr=8-20
+
+Convertidor de tensión LM2596:
+https://www.aliexpress.com/ssr/300000512/BundleDeals2?spm=a2g0o.productlist.main.8.7640294b1tVN8M&productIds=1005010001439374:12000050809070656&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005010001439374%7C_p_origin_prod%3A&pvid=29e3fe56-5e6c-4c3d-964c-b59f514056d5&_gl=1*gokf28*_gcl_aw*R0NMLjE3NzcwNjY2NjQuQ2p3S0NBandxYXpQQmhBTEVpd0FPdVhxZFBNMTFrS1JLRWt5aHJBekFjWlJIVXVoeWhjUC12QUlUREh5c2VOWG02RXFNdHFHVWppcEtob0NwTWtRQXZEX0J3RQ..*_gcl_dc*R0NMLjE3NzcwNjY2NjQuQ2p3S0NBandxYXpQQmhBTEVpd0FPdVhxZFBNMTFrS1JLRWt5aHJBekFjWlJIVXVoeWhjUC12QUlUREh5c2VOWG02RXFNdHFHVWppcEtob0NwTWtRQXZEX0J3RQ..*_gcl_au*NjM0MjQwMjAxLjE3NzIyMjY1NDg.*_ga*MTU5MTQ1OTMxMS4xNzcyMjI2NTM3*_ga_VED1YSGNC7*czE3Nzc3NjkwMDAkbzMzJGcxJHQxNzc3NzY5NDYyJGoxMiRsMCRoMA..
+
+Jack Power:
+https://es.aliexpress.com/item/1005009235247256.html?spm=a2g0o.productlist.main.8.3764f2e51mLUG4&aem_p4p_detail=202605021804566603703207038000006234345&algo_pvid=1caab510-7f65-4172-815a-eeaa0b921e23&algo_exp_id=1caab510-7f65-4172-815a-eeaa0b921e23-7&pdp_ext_f=%7B%22order%22%3A%22280%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21EUR%210.95%210.92%21%21%217.41%217.19%21%40211b430817777702962978772e4399%2112000048419270437%21sea%21ES%21197759036%21X%211%210%21n_tag%3A-29919%3Bd%3A8d05e9c%3Bm03_new_user%3A-29895&curPageLogUid=yJH1lSsh51tR&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005009235247256%7C_p_origin_prod%3A&search_p4p_id=202605021804566603703207038000006234345_2
+
+Conectores JST 2mm:
+https://es.aliexpress.com/item/1005006019171419.html?spm=a2g0o.productlist.main.15.327blDdWlDdWsc&algo_pvid=6eb4e806-7062-4d5d-ac95-95077de4abc5&algo_exp_id=6eb4e806-7062-4d5d-ac95-95077de4abc5-14&pdp_ext_f=%7B%22order%22%3A%2267%22%2C%22spu_best_type%22%3A%22price%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21EUR%211.07%211.07%21%21%218.39%218.39%21%402103963717777703895766327edde5%2112000035348892944%21sea%21ES%21197759036%21X%211%210%21n_tag%3A-29919%3Bd%3A8d05e9c%3Bm03_new_user%3A-29895&curPageLogUid=GzicIIMxJBGi&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005006019171419%7C_p_origin_prod%3A
+
+Condensador de 100uF 25V:
+https://es.aliexpress.com/item/1005004822054743.html?spm=a2g0o.productlist.main.2.576c1cYP1cYPUm&algo_pvid=75f0b3ee-5e25-497c-a712-38464891bde3&algo_exp_id=75f0b3ee-5e25-497c-a712-38464891bde3-1&pdp_ext_f=%7B%22order%22%3A%22153%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21EUR%211.47%211.47%21%21%211.68%211.68%21%402103892f17777704799652115e83b9%2112000030616697458%21sea%21ES%21197759036%21X%211%210%21n_tag%3A-29919%3Bd%3A8d05e9c%3Bm03_new_user%3A-29895&curPageLogUid=bk0NaLfIWVal&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005004822054743%7C_p_origin_prod%3A
+
+--------------------------------------------------------------
+Piezas 3D:
+https://www.tinkercad.com/things/cymDPUa1OKE-slider-camera-v2?sharecode=_pDbMYWpa7AOv3BE3q7SO68zM5EyoqhRyqvGeT4zzBk
+
+-------------------------------------------------------------
+
+Documentación adicional:
+A4988
+https://www.luisllamas.es/motores-paso-paso-arduino-driver-a4988-drv8825/
+https://www.diarioelectronicohoy.com/blog/descripcion-del-driver-a4988
+
+LN298
+https://www.luisllamas.es/arduino-motor-corriente-continua-l298n/
+
+Detector infrarrojos
+https://www.luisllamas.es/detectar-obstaculos-con-sensor-infrarrojo-y-arduino/
+
